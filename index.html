@@ -3,42 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Access Denied</title>
+    <title>Access Denied – Invalid API Key</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background: #002244; /* Seahawks College Navy */
             margin: 0;
-            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #002244; /* Seahawks Navy */
+            color: #ffffff;
             display: flex;
             justify-content: center;
             align-items: center;
             height: 100vh;
-            color: #A5ACAF; /* Wolf Gray */
         }
+
         .container {
-            text-align: center;
-            background: #ffffff;
+            background-color: #A5ACAF; /* Seahawks Wolf Gray */
             padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
-            border-top: 8px solid #69BE28; /* Action Green */
+            border-radius: 10px;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
         }
+
         h1 {
-            margin-bottom: 10px;
-            color: #002244; /* Navy */
+            color: #002244;
+            margin-bottom: 20px;
         }
-        p {
-            margin-top: 0;
-            font-size: 1.1em;
-            color: #333;
+
+        .highlight {
+            color: #69BE28; /* Seahawks Action Green */
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #69BE28;
+            color: #002244;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 25px;
+        }
+
+        button:hover {
+            background-color: #7cd63a;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>API Key Invalid</h1>
-        <p>Access to the service has been denied.</p>
+        <h1>Access Denied</h1>
+        <p>Your request could not be processed because the provided <span class="highlight">API key is invalid</span>.</p>
+        <p>Please verify that your API key is correctly configured and that your account has sufficient balance to access game services.</p>
+        <p>If the issue persists, contact your administrator or service provider for further assistance.</p>
+        <button onclick="location.reload()">Retry</button>
     </div>
 </body>
 </html>
