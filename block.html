@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Access Verification</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      background: #002244;
+      color: #A5ACAF;
+    }
+    h1 {
+      color: #69BE28;
+    }
+    .error {
+      border: 3px solid #69BE28;
+      background: #A5ACAF;
+      color: #002244;
+      padding: 25px;
+      font-size: 20px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<script>
+  
+  document.body.innerHTML = `
+      <h1 style="color:#69BE28;">403 — Forbidden</h1>
+      <div class="error">
+        This Steak Networks API key is authorized exclusively for approved Google Sites domains.
+        <br><br>
+        Access from any other website, embed, copied page, or unauthorized environment is strictly prohibited.
+        Unauthorized usage has been logged and forwarded to the Steak Networks security team for review.
+        <br><br>
+        If you believe this message was shown in error, please contact the Steak Networks Discord Server
+        for verification and assistance.
+      </div>
+    `;
+  
+</script>
+
+</body>
+</html>
